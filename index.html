@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyA5FNHlDo3DbVC7nHUaa6Ft_x5BPdaFPxo",
+  authDomain: "bands-website.firebaseapp.com",
+  projectId: "bands-website",
+  storageBucket: "bands-website.firebasestorage.app",
+  messagingSenderId: "668566363209",
+  appId: "1:668566363209:web:474de2f912c99556a8f398",
+  measurementId: "G-XTV8DTPS8P"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+    <title>Ballad of Blues - Live Band from Pondicherry</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Ballad of Blues - Live Music for Beautiful Evenings. Contemporary Ballads, Jazz, RnB, Rock, Blues from Pondicherry, India." />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <!-- <img src="assets/images/Band_logo.png" alt="Ballad of Blues Logo" class="hero-logo" /> -->
+        <h1 class="hero-title">Ballad of Blues</h1>
+        <p class="hero-tagline">Live Music for Beautiful Evenings</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Book Us</a>
+          <a href="https://www.instagram.com/ballad_of_blues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch on Instagram</a>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-brand">Ballad of Blues</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#genres">Genres</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="about" class="section about-section">
+        <div class="container">
+          <h2 class="section-title">About the Band</h2>
+          <div class="about-content">
+            <p>Born from a shared passion for soulful melodies and heartfelt lyrics, Ballad of Blues is a live music band based in the coastal charm of Pondicherry, India. We believe in the power of live music to transform ordinary evenings into extraordinary memories.</p>
+            <p>Our journey began with a simple vision: to create intimate musical experiences that resonate with the soul. Whether it's a quiet café corner, a lively corporate gathering, or a romantic rooftop under the stars, we bring warmth and authenticity to every performance.</p>
+            <p>What sets us apart is our multilingual repertoire spanning English, Hindi, and Tamil songs across diverse genres. From the timeless elegance of ballads to the raw emotion of blues, from the sophistication of jazz to the energy of rock, we craft each setlist to match the mood and moment.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services-section">
+        <div class="container">
+          <h2 class="section-title">What We Offer</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">🎵</div>
+              <h3>Cafés & Restaurants</h3>
+              <p>Live music to enhance dining experiences and create a warm ambiance</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🎤</div>
+              <h3>Corporate Events</h3>
+              <p>Professional performances for gatherings, celebrations, and networking events</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🎹</div>
+              <h3>Private Gatherings</h3>
+              <p>Intimate performances for weddings, anniversaries, and special occasions</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🌅</div>
+              <h3>Outdoor Performances</h3>
+              <p>Rooftop sessions and outdoor gigs perfect for beautiful evenings</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🎸</div>
+              <h3>Acoustic Sets</h3>
+              <p>Stripped-down, intimate performances for chill sessions and cozy venues</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="genres" class="section genres-section">
+        <div class="container">
+          <h2 class="section-title">Genres & Styles</h2>
+          <div class="genres-grid">
+            <div class="genre-tag">Contemporary Ballads</div>
+            <div class="genre-tag">Jazz</div>
+            <div class="genre-tag">R&B</div>
+            <div class="genre-tag">Rock</div>
+            <div class="genre-tag">Blues</div>
+            <div class="genre-tag">Country</div>
+            <div class="genre-tag">English Songs</div>
+            <div class="genre-tag">Hindi Songs</div>
+            <div class="genre-tag">Tamil Songs</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery-section">
+        <div class="container">
+          <h2 class="section-title">Performance Gallery</h2>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="assets/images/photo_2026-02-10_13-29-06_(2).jpg" alt="Live performance at venue" loading="lazy" />
+            </div>
+            <div class="gallery-item">
+              <img src="assets/images/photo_2026-02-10_13-39-32_(2).jpg" alt="Band member portrait" loading="lazy" />
+            </div>
+            <div class="gallery-item">
+              <img src="assets/images/photo_2026-02-10_13-39-32_(4).jpg" alt="Acoustic performance" loading="lazy" />
+            </div>
+            <div class="gallery-item">
+              <img src="assets/images/ballad_of_blues.jpeg" alt="Evening performance" loading="lazy" />
+            </div>
+            <div class="gallery-item gallery-item-logo">
+              <img src="assets/images/Band_logo.png" alt="Ballad of Blues Logo" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="memories" class="section memories-section">
+        <div class="container">
+          <h2 class="section-title">Memories & Highlights</h2>
+          <div class="memories-grid">
+            <div class="memory-card">
+              <div class="memory-image">
+                <img src="assets/images/photo_2026-02-10_13-29-06_(2).jpg" alt="Live at Café" loading="lazy" />
+              </div>
+              <p class="memory-caption">Live at Café</p>
+            </div>
+            <div class="memory-card">
+              <div class="memory-image">
+                <img src="assets/images/photo_2026-02-10_13-39-32_(4).jpg" alt="Acoustic Night" loading="lazy" />
+              </div>
+              <p class="memory-caption">Acoustic Night</p>
+            </div>
+            <div class="memory-card">
+              <div class="memory-image">
+                <img src="assets/images/ballad_of_blues.jpeg" alt="Rooftop Sessions" loading="lazy" />
+              </div>
+              <p class="memory-caption">Rooftop Sessions</p>
+            </div>
+            <div class="memory-card">
+              <div class="memory-image">
+                <img src="assets/images/photo_2026-02-10_13-39-32_(2).jpg" alt="Evening Blues" loading="lazy" />
+              </div>
+              <p class="memory-caption">Evening Blues</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <h2 class="section-title">Book Us</h2>
+          <div class="contact-content">
+            <p class="contact-intro">Ready to make your event unforgettable? We'd love to perform for you.</p>
+            <div class="contact-info">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:writetoshadrach@gmail.com" class="contact-link">writetoshadrach@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Instagram</span>
+                <a href="https://www.instagram.com/ballad_of_blues" target="_blank" rel="noopener noreferrer" class="contact-link">@ballad_of_blues</a>
+              </div>
+            </div>
+            <div class="cta-message">
+              <p>DM us on Instagram for bookings</p>
+              <a href="https://www.instagram.com/ballad_of_blues" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Message Us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">Ballad of Blues &copy; 2026 – Live Band from Pondicherry</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/ballad_of_blues" target="_blank" rel="noopener noreferrer" class="social-link">Instagram</a>
+          <a href="mailto:writetoshadrach@gmail.com" class="social-link">Email</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
